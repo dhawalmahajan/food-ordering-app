@@ -1,12 +1,27 @@
-import { Text, View } from "react-native";
+import { offers } from "@/constants";
+import { Text } from "@react-navigation/elements";
+import { FlatList, Pressable, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import "./globals.css";
 
 export default function Index() {
 	return (
-		<View className="flex-1 items-center justify-center bg-white">
-			<Text className="text-xl font-bold text-red-500">
-				Welcome to Nativewind by dhawal!
-			</Text>
-		</View>
+		<SafeAreaView>
+			<FlatList
+				data={offers}
+				renderItem={({ item, index }) => {
+					return (
+						<View>
+							<Pressable
+								className="offer-card"
+								style={{ backgroundColor: item.color }}
+							>
+								<Text>{item.title}</Text>
+							</Pressable>
+						</View>
+					);
+				}}
+			/>
+		</SafeAreaView>
 	);
 }
