@@ -7,8 +7,7 @@ import * as Sentry from "@sentry/react-native";
 import "./globals.css";
 
 Sentry.init({
-	dsn: "https://94edd17ee98a307f2d85d750574c454a@o4506876178464768.ingest.us.sentry.io/4509588544094208",
-
+	dsn: "https://e3b95e22315c281f80bc5a7217579465@o4510232922226688.ingest.us.sentry.io/4510232938545152",
 	// Adds more context data to events (IP address, cookies, user, etc.)
 	// For more information, visit: https://docs.sentry.io/platforms/react-native/data-management/data-collected/
 	sendDefaultPii: true,
