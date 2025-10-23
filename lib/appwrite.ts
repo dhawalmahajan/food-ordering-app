@@ -14,7 +14,7 @@ export const appwriteConfig = {
 	projectId: process.env.EXPO_PUBLIC_APPWRITE_PROJECT_ID!,
 	platform: "com.dhawanmahajan.food-ordering-app",
 	databaseId: "68f7134500204494b91f",
-	bucketId: "68643e170015edaa95d7",
+	bucketId: "68f9df0900129fd23d2b",
 	userCollectionId: "user",
 	categoriesCollectionId: "68643a390017b239fa0f",
 	menuCollectionId: "68643ad80027ddb96920",

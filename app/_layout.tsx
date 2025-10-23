@@ -23,7 +23,8 @@ Sentry.init({
 	// uncomment the line below to enable Spotlight (https://spotlightjs.com)
 	// spotlight: __DEV__,
 });
-
+Sentry.captureMessage("App launched successfully");
+// Sentry.showFeedbackWidget();
 export default Sentry.wrap(function RootLayout() {
 	const { isLoading, fetchAuthenticatedUser } = useAuthStore();
 
@@ -48,5 +49,3 @@ export default Sentry.wrap(function RootLayout() {
 
 	return <Stack screenOptions={{ headerShown: false }} />;
 });
-
-Sentry.showFeedbackWidget();
