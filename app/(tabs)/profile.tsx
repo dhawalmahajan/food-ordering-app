@@ -1,11 +1,14 @@
-import {View, Text} from 'react-native'
+import { Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 const Profile = () => {
-    return (
-        <View>
-            <Text>Profile</Text>
-        </View>
-    )
-}
+	return (
+		<SafeAreaView className="bg-white h-full">
+			<View>
+				<Text>Profile</Text>
+			</View>
+		</SafeAreaView>
+	);
+};
 
-export default Profile
+export default Profile;
